@@ -51,6 +51,7 @@ h3 {
 }
 .left-column {
   background-color: rgb(212 150 73);
+  min-width: 528px;
 }
 
 .hero-section {
