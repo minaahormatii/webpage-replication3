@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpage Replication 3</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+      integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Meie+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link href="styles/main.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <header>
+        <nav>
+          <div class="nav-label">
+            <img src="./assets/starbucks logo.png" alt="logo" />
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <div class="main-page">
+          <div class="left-column">
+            <div class="hero-section">
+              <img src="./assets/coffee 1.avif" alt="Coffee" />
+            </div>
+          </div>
+          <div class="right-column">
+            <div class="form-content">
+              <form action="https://httpbin.org/post" method="post">
+                <div class="input-containers">
+                  <h3 class="login-header">Login</h3>
+                  <i class="fa-solid fa-envelope"></i>
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Email: Required"
+                    id="email"
+                    required
+                  />
+                  <i class="fa-solid fa-lock"></i>
+                  <input
+                    type="password"
+                    name="password"
+                    placeholder="Password: Required"
+                    id="password"
+                    required
+                  />
+                  <button type="submit">
+                    <div><i class="fa-solid fa-circle-check"></i>Submit</div>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
